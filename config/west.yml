@@ -20,6 +20,12 @@ manifest:
       url-base: https://github.com/rloutier
     - name: rschenk
       url-base: https://github.com/rschenk
+    
+    # Added these for the Forager
+    - name: pandakb
+      url-base: https://github.com/PandaKBLab
+    - name: caksoylar
+      url-base: https://github.com/caksoylar
 
   projects:
       # We rely on a fork of ZMK for a couple of reasons:
@@ -80,6 +86,15 @@ manifest:
     - name: zmk-keyboard-re-gret
       remote: rschenk
       revision: 34ca1fc7dc6991475b0c20f2c8361598e7aaeaca
+
+      # Forager
+    - name: forager-zmk-module
+      remote: pandakb
+      revision: e1248535b2947fba95bb6307fa1b912ddd21c224
+      # And the RGB LED widget to go with the PandaKB variant.
+    - name: zmk-rgbled-widget
+      remote: caksoylar
+      revision: e6b467792a1dabef8cfa5c9fd26bfefc9c16662b
 
   self:
     path: config
