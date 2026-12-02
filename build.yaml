@@ -181,3 +181,14 @@ include:
   - board: nice_nano@2//zmk
     shield: settings_reset
     artifact-name: nice_nano_v2_settings_reset
+
+    ###
+    # Forager from PandaKB
+    ###
+  - board: xiao_ble//zmk
+    shield: forager_left rgbled_adapter
+    snippet: studio-rpc-usb-uart
+  - board: xiao_ble//zmk
+    shield: forager_right rgbled_adapter
+  - board: xiao_ble//zmk
+    shield: settings_reset
